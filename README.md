@@ -1,6 +1,6 @@
 # Security+ Roadmap — SY0-701 Study Site
 
-**Live site:** https://securityplus-roadmap.netlify.app
+**Live site:** https://trek2tech.com
 
 An interactive study site for the CompTIA Security+ (SY0-701) exam, built by an IT professional who holds Security+ and is now studying for Linux+.
 
